@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        background-color: rgb(236, 226, 244);
+        }
+        header h1{ 
+            text-align: center;
+            background-color: rgba(147, 116, 161, 0.792);
+            border-radius: 12px;
+            margin: 10px 20px;
+            font-size: 1.8rem;
+            padding: 10px;
+            color: #fff;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+            
+        }
+        .nav {
+  margin: 20px;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.nav li {
+  position: relative;
+}
+
+.nav > li > a {
+  background-color: #9374a1ca;
+  color: #fff;
+  text-decoration: none;
+  margin: 0 20px;
+  padding: 10px 20px;
+  border-radius: 15px;
+  display: block;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.nav ul {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  background-color: #efddf8ca;
+  border-radius: 5px;
+  display: none;
+  list-style: none;
+  padding: 10px 0;
+  min-width: 220px;
+}
+
+.nav ul li a {
+  background-color: #efddf8ca;
+  color: #231928ca;
+  padding: 10px 20px;
+  display: block;
+  border-radius: 0;
+  text-decoration: none;
+}
+
+.nav ul li a:hover {
+  background-color: #e0cbed;
+}
+
+.nav li:hover > ul {
+  display: block;
+}
+
+.nav ul ul {
+  left: 100%;
+  top: 0;
+  background-color: #efddf8ca;
+  border-radius: 5px;
+  display: none;
+}
+
+.nav ul li:hover > ul {
+  display: block;
+}
+
+        
+      figure {
+        text-align: center;
+        margin: 20px;
+      }
+      h2{
+        color: rgb(58, 35, 58);
+        margin-bottom: 50px;
+        text-align: center;
+       }
+      h3 li{
+        color: rgb(95, 61, 95);
+        margin-top: 10px;
+        
+      }
+      h4{
+         color: rgb(159, 117, 159);
+        margin-top: 10px;
+      }
+      .content
+        {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px;
+            
+        }
+      section{
+        border: 1px groove #9374a1;
+        margin: 10px;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: #e1cce8 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+      }
+      article{
+        border: 2px dotted #9374a1;
+         margin: 10px;
+        padding: 30px;
+        border-radius: 15px;
+         box-shadow: #e1cce8 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+      
+      }
+      article section{
+        border: 2px dotted #9374a1;
+         margin: 10px;
+        padding: 30px;
+        border-radius: 15px;
+      }
+       section h2 li{
+         margin-bottom: 20px;
+          
+        }
+      ol{
+        list-style: none;
+        margin: 10px;
+      }
+      aside{
+        border: 1px solid #9374a1;
+        padding: 50px 20px;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+     margin: 10px;
+      box-shadow: #e1cce8 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+      
+      }
+      aside p {
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Larbi Ben M&#39;hidi</h1>
+    
+        <ul class="nav">
+  <li><a href="#intro">Introduction</a></li>
+  <li>
+    <a href="#bio">Biographie</a>
+    <ul class="snav">
+      <li><a href="#enfance">Enfance et formation</a></li>
+      <li class="second">
+        <a href="#engagement">Engagement politique</a>
+        <ul class="ssnav">
+          <li><a href="#mtld">Le MTLD</a></li>
+          <li><a href="#fln">Le FLN</a></li>
+          <li><a href="#bam">La bataille d'Alger et la mort</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+  <li><a href="#hommage">Hommages</a></li>
+</ul>
+
+      
+    </header>
+    <div class="content">
+    <main>
+
+    <ol>
+        <section id="intro">
+          <figure>
+        
+          <img
+            src="imgtp1.png"
+            alt="Photo De Larbi Ben M’hidi"
+          />
+          <figcaption>Photo De Larbi Ben M’hidi</figcaption>
+       
+      </figure> 
+      <h2 ><li>Introduction</li></h2>
+
+      <p>
+        <b>Mohamed Larbi Ben M'hidi</b>, né en 1923 à
+        <a href="https://fr.wikipedia.org/wiki/Ain_M%27lila"> Aïn M'lila</a>
+        dans l'actuelle wilaya d'<a href="https://fr.wikipedia.org/wiki/Wilaya_d%27Oum_El_Bouaghi">Oum El Bouaghi</a> et mort assassiné en 1957 à
+       <a href="https://fr.wikipedia.org/wiki/Alger">Alger</a> , est un militant nationaliste algérien, membre du PPA, puis du
+        MTLD, un des fondateurs du FLN en 1954, puis combattant pendant <a href="https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie"> la
+        guerre d'Algérie </a>(1954-1962). Arrêté en février 1957, il est torturé,
+        puis exécuté sans jugement par l'armée française durant la bataille
+        d’Alger.
+      </p>
+      <p>
+        Il est considéré comme un héros de la révolution en Algérie et son nom a
+        été attribué à plusieurs lieux et édifices institutionnels.
+      </p>
+    </section>
+    <section id="bio">
+      <h2><li>Biographie</li></h2>
+      <ol>
+        <article id="enfance">
+        <h3><li>Enfance et formation</li></h3>
+
+        <figure>
+          <center>
+            <img
+              src="img2tp1.png"
+              alt=" La maison de Larbi Ben M'hidi à Biskra.
+"
+            />
+            <figcaption>La maison de Larbi Ben M'hidi à Biskra.</figcaption>
+          </center>
+        </figure>
+        <p>
+          Cadet d'une famille rurale aisée de trois filles et deux garçons, il
+          naît dans le village d'El Kouahi à Aïn M'lila (40 km au sud de
+          Constantine). Après une année à l'école primaire française, il part
+          pour Batna où il obtient son certificat d’études primaires, puis
+          commence des études secondaires à Biskra. En 1939, il s'engage dans
+          les rangs des Scouts musulmans algériens ; au bout de quelques mois,
+          il devient chef de groupe scout.
+        </p>
+</article>
+<article id="engagement">
+        <h3><li>Engagement politique</li></h3>
+       
+          <figure>
+            <center>
+              <img
+                src="img3tp1.png"
+                alt="« Groupe des six », chefs du FLN. Photo prise juste avant le déclenchement de la révolution  du 1er novembre 1954"
+              />
+              <figcaption>
+                « Groupe des six », chefs du FLN. Photo prise juste avant le
+                déclenchement de la révolution du 1er novembre 1954
+              </figcaption>
+            </center>
+          </figure>
+       
+        <ol>
+            <section id="mtld">
+          <h4><li>Le MTLD</li></h4>
+         
+            <p>
+              Ben M'hidi travaille ensuite comme comptable au service du Génie
+              civil de Biskra pendant quelques mois, puis s'installe à
+              Constantine et devient un militant très actif du Parti du peuple
+              algérien (PPA). Ben M'hidi adhère au mouvement des Amis du
+              manifeste et de la liberté (AML) fondé par Ferhat Abbas et
+              participe au congrès de mars 1945.
+            </p>
+            <p>
+              Il est arrêté après les massacres du 8 mai 1945. Le PPA étant
+              devenu clandestin après 1945, il adhère au Mouvement pour le
+              triomphe des libertés démocratiques (MTLD) et devient cadre de
+              l'Organisation spéciale (OS). Lors du démantèlement de cette
+              structure en 1950, il est de nouveau recherché et condamné par
+              défaut à dix ans de prison pour « menées subversives et activité
+              illégale ».
+            </p>
+            </section>
+            <section id="fln">
+          <h4><li>Le FLN</li></h4>
+         
+            <p>
+              En avril 1954, Ben M'hidi est l'un des neuf fondateurs du Comité
+              révolutionnaire d'unité et d'action qui le 10 octobre 1954
+              transforment le CRUA en FLN et décident de la date du 1er novembre
+              1954 comme date du déclenchement de la lutte armée pour
+              l'indépendance algérienne lors de la réunion du 25 juillet 1954
+              dans une modeste villa du Clos Salambier appartenant à Lyès
+              Deriche. On lui confie la direction de l'Oranie (wilaya V à partir
+              de 1956) qui est sa première responsabilité ; il l'organise
+              efficacement malgré les difficultés.
+            </p>
+            <p>
+              En 1956, laissant le commandement de la wilaya V à son lieutenant
+              Abdelhafid Boussouf, il devient membre du Conseil national de la
+              révolution algérienne ; il est proche des idées d'Abane Ramdane et
+              de Krim Belkacem.
+            </p>
+            </section>
+            <section id="bam">
+          <h4><li>La bataille d'Alger et la mort</li></h4>
+          
+            <p>
+              Nommé à la tête de la zone autonome d'Alger, il participe à
+              l'organisation des premiers attentats dans la capitale (notamment
+              ceux du 30 septembre 1956). En janvier, le gouverneur général
+              Robert Lacoste lance la bataille d'Alger, confiant aux
+              parachutistes du général Massu les pouvoirs de police dans la Zone
+              Alger-Sahel.
+            </p>
+            <p>
+              Larbi Ben M'hidi est arrêté le 23 février 1957 par les
+              parachutistes (la direction de la ZAA passe alors à son adjoint
+              Yacef Saâdi, responsable militaire) ; refusant de parler sous la
+              torture, il est tué par un groupe de soldats français aux ordres
+              du futur général Paul Aussaresses, dans la nuit du 3 au 4 mars
+              1957.
+            </p>
+            <figure>
+              <center>
+                <img
+                  src="img4tp1.png"
+                  alt="Arrestation de Larbi Ben M'Hidi."
+                />
+                <figcaption>Arrestation de Larbi Ben M'Hidi.</figcaption>
+              </center>
+            </figure>
+            </section>
+        </ol>
+        </ol>
+</article>
+        </section>
+   
+      <section id="hommage">
+      <h2><li>Hommages</li></h2>
+    
+   
+    <p>
+      Héros national en Algérie, il est enterré dans le « carré des martyrs » du
+      cimetière d'El Alia, à Alger.
+    </p>
+    <p>
+      En son honneur, Marsa Ben M'Hidi, une commune de la wilaya de Tlemcen,
+      porte son nom. Il en de même de l'ex-village Morris, maintenant sous
+      préfecture dans la Wilaya d'El Tarf, qui porte le nom Ben M'hidi.
+    </p>
+    <p>
+      À l'instar de la rue Larbi Ben M’Hidi, une importante artère d'Alger
+      (ancienne rue d'Isly), chaque ville d'Algérie a une rue portant son nom,
+      ainsi que différents établissements scolaires à travers le pays,
+      l’université d'Oum El Bouaghi, et des plages de la ville de Skikda
+      (anciennement plages Jeanne d'Arc).
+    </p>
+     
+     </section>
+    </ol>
+    </main>
+      <aside>
+    <h2>Informations importantes</h2>
+    <p><b>Naissance</b> 1923, Ain M'lila, Aurès, Algérie</p>
+    <p>
+      <b>Décès</b> 4 mars 19571 (à 34 ans) au maquis dans une ferme à 20 km au
+      sud d'Alger
+    </p>
+    <p><b>Origine</b> Algérie</p>
+    <p><b>Allégeance</b> FLN</p>
+    <p><b>Arme</b> Armée de libération nationale</p>
+    <p><b>Grade</b> Chef de l'ALN</p>
+    <p><b>Années de service</b> 1945-1957</p>
+    <p><b>Commandement</b> Wilaya V, Zone autonome d'Alger</p>
+    <p><b>Conflits</b> Guerre d'Algérie</p>
+    <p><b>Faits d'armes</b> Batailles dans l'Oranie , Bataille d’Alger</p>
+    <p>
+      <b>Autres fonctions</b> Membre fondateur du FLN (1954), Membre fondateur
+      de la Zone autonome d'Alger (1956), Membre du CCE (1956)
+    </p>
+      </aside>
+    
+    </div>
+  </body>
+</html>
